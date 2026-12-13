@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1020" />
+    <meta name="description" content="Pika is a desktop messaging app for conversations with friends, live updates, and a little more intention." />
+    <meta property="og:title" content="Pika — conversations, kept close" />
+    <meta property="og:description" content="A thoughtful desktop messenger built around friends, live conversations, and private local history." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/pika-mark.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <title>Pika — conversations, kept close</title>
+  </head>
+  <body>
+    <div class="page-glow" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Pika home"><span class="brand-mark" aria-hidden="true">p</span><span>pika<span class="brand-period">.</span></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span></button>
+      <nav id="main-navigation" class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#features">Features</a><a href="#download">Get Pika</a>
+        <a class="nav-github" href="https://github.com/mohamed-adhd/Live-message-/releases" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main id="top">
+      <section class="hero section-shell">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span>A desktop messenger by Mohamed Amdouni</div>
+          <h1>Good conversations<br />deserve <span>their own space.</span></h1>
+          <p class="hero-description">Pika keeps conversations with friends close, considered, and easy to return to. A calmer place for the people you want to keep in touch with.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#download">Explore Pika <span aria-hidden="true">↘</span></a><a class="button button-quiet" href="#about">See how it works <span aria-hidden="true">↓</span></a></div>
+          <div class="hero-footnote"><span class="dot dot-lavender"></span>Built for desktop · Designed for real conversations</div>
+        </div>
+        <div class="hero-visual" aria-label="Illustration of a Pika conversation">
+          <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div><div class="ambient-star star-one">✳</div><div class="ambient-star star-two">✦</div>
+          <div class="app-window">
+            <div class="window-top"><div class="window-controls"><i></i><i></i><i></i></div><span>pika</span><span class="window-menu">•••</span></div>
+            <div class="messenger-layout">
+              <aside class="chat-sidebar">
+                <div class="sidebar-head"><div class="mini-brand"><span class="mini-mark">p</span><span>pika</span></div><button class="compose-button" aria-label="New conversation">＋</button></div>
+                <div class="search-field"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.8" cy="8.8" r="5.8"/><path d="m13 13 4 4"/></svg><span>Find a friend</span></div>
+                <div class="sidebar-label">MESSAGES <span>02</span></div>
+                <div class="friend-row selected"><div class="avatar avatar-blue">N</div><div class="friend-copy"><strong>Nour</strong><span>that sounds like a plan</span></div><span class="friend-time">10:42</span></div>
+                <div class="friend-row"><div class="avatar avatar-peach">Y</div><div class="friend-copy"><strong>Youssef</strong><span>sent you an invite</span></div><span class="unread-mark"></span></div>
+                <div class="sidebar-bottom"><div class="profile-avatar">M</div><div><strong>Mohamed</strong><small>@mohamed</small></div><span class="profile-dots">•••</span></div>
+              </aside>
+              <section class="chat-panel" aria-label="Example conversation with Nour">
+                <div class="chat-heading"><div class="avatar avatar-blue">N</div><div><strong>Nour</strong><small>Conversation</small></div><button aria-label="More conversation options">•••</button></div>
+                <div class="chat-date"><span></span><small>TODAY</small><span></span></div>
+                <div class="message message-in">Hey, did you get a chance to look at the photos?</div>
+                <div class="message message-out">Just did. The light in the last one is unreal.</div>
+                <div class="message message-in">Right? I want to go back this weekend.</div>
+                <div class="message message-out">I’m in. Coffee first, then we’ll see where we end up.<small>10:42</small></div>
+                <div class="message-composer"><span>Write a message…</span><button aria-label="Send message"><svg viewBox="0 0 20 20"><path d="m3 10 14-7-4 14-3-6-7-1Zm7 1 7-8"/></svg></button></div>
+              </section>
+            </div>
+          </div>
+          <div class="floating-note note-top"><span class="note-icon">↗</span><span><b>Stay in touch</b><small>One friend at a time.</small></span></div>
+          <div class="floating-note note-bottom"><span class="note-spark">✦</span><span><b>Made for the everyday</b><small>Messages that feel like yours.</small></span></div>
+        </div>
+      </section>
+      <section class="facts-band section-shell" aria-label="Pika at a glance">
+        <div class="fact-intro">Small by design.<br /><span>Thoughtful by default.</span></div>
+        <div class="fact"><strong>6</strong><span>core account<br />and chat workflows</span></div>
+        <div class="fact"><strong>1:1</strong><span>conversations built<br />around friends</span></div>
+        <div class="fact"><strong>SQLite</strong><span>local message<br />persistence</span></div>
+        <div class="fact"><strong>TCP</strong><span>client/server<br />message relay</span></div>
+      </section>
+      <section id="about" class="about-section section-shell reveal">
+        <div class="section-label"><span>01 / THE IDEA</span><span class="label-rule"></span><span>CONVERSATION, WITHOUT THE CLUTTER</span></div>
+        <div class="about-grid"><h2>Connection feels better<br />when it feels <em>personal.</em></h2><div class="about-copy"><p>Pika is a desktop messenger built around a simple idea: it should be easy to find your people, pick up where you left off, and keep a conversation going.</p><p>Start with an account, find a friend, and let the chat unfold. Message history is saved locally while the client and relay server carry updates between conversations.</p><a href="#features" class="inline-link">Meet the features <span aria-hidden="true">↘</span></a></div></div>
+      </section>
+      <section id="features" class="features-section section-shell reveal">
+        <div class="section-label"><span>02 / THE DETAILS</span><span class="label-rule"></span><span>MADE TO KEEP THINGS MOVING</span></div>
+        <div class="feature-heading"><h2>Everything you need<br /><em>to stay close.</em></h2><p>From a first hello to picking up a familiar thread, Pika brings the essential parts of staying in touch into one focused desktop app.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card"><div class="feature-index">01 <span>01</span></div><div class="feature-icon icon-account">↗</div><h3>Your own account</h3><p>Create an account, sign in, recover access by email, or remove your account from the app.</p><span class="feature-tag">ACCOUNT · RECOVERY</span></article>
+          <article class="feature-card"><div class="feature-index">02 <span>02</span></div><div class="feature-icon icon-chat">⌁</div><h3>One-to-one chat</h3><p>Send messages to friends and keep a local history you can return to.</p><span class="feature-tag">MESSAGES · HISTORY</span></article>
+          <article class="feature-card"><div class="feature-index">03 <span>03</span></div><div class="feature-icon icon-friends">＋</div><h3>Find your people</h3><p>Search for friends, send invites, and accept requests to start a conversation.</p><span class="feature-tag">FRIENDS · INVITES</span></article>
+          <article class="feature-card"><div class="feature-index">04 <span>04</span></div><div class="feature-icon icon-sync">↔</div><h3>Live updates</h3><p>A TCP relay carries message and invite updates between connected clients.</p><span class="feature-tag">CLIENT · SERVER</span></article>
+          <article class="feature-card"><div class="feature-index">05 <span>05</span></div><div class="feature-icon icon-notify">◌</div><h3>Desktop notifications</h3><p>Linux desktop notifications help you notice incoming messages and friend requests.</p><span class="feature-tag">LINUX DESKTOP</span></article>
+          <article class="feature-card"><div class="feature-index">06 <span>06</span></div><div class="feature-icon icon-local">⌂</div><h3>Local-first history</h3><p>SQLite stores account, invite, and message data locally on the client device.</p><span class="feature-tag">SQLITE · LOCAL DATA</span></article>
+        </div>
+      </section>
+      <section class="how-section section-shell reveal">
+        <div class="section-label"><span>03 / A SIMPLE FLOW</span><span class="label-rule"></span><span>FROM HELLO TO HISTORY</span></div>
+        <div class="how-grid"><div><h2>People first.<br /><em>Everything else follows.</em></h2><p class="how-intro">Pika keeps the path from account to conversation easy to understand.</p></div><ol class="steps"><li><span>01</span><div><h3>Make it yours</h3><p>Create an account with a username and email.</p></div></li><li><span>02</span><div><h3>Find a friend</h3><p>Search by username and send an invite.</p></div></li><li><span>03</span><div><h3>Pick up the thread</h3><p>Chat, receive live updates, and come back to your history.</p></div></li></ol></div>
+      </section>
+      <section id="download" class="download-section section-shell reveal">
+        <div class="download-card"><div class="download-copy"><div class="eyebrow"><span class="eyebrow-line"></span>PIKA FOR DESKTOP</div><h2>There’s a place<br />for your people.</h2><p>Installer packages aren’t published yet. Follow the project or browse the source while the first downloadable build is being prepared.</p><div class="download-actions"><a class="button button-primary" href="https://github.com/mohamed-adhd/Live-message-/releases" target="_blank" rel="noreferrer">Check releases <span aria-hidden="true">↗</span></a><a class="text-action" href="https://github.com/mohamed-adhd/Live-message-" target="_blank" rel="noreferrer">Browse source <span aria-hidden="true">↗</span></a></div></div><div class="release-panel"><div class="release-label">DOWNLOADS</div><div class="release-count">0</div><div class="release-state">published installers</div><div class="release-rule"></div><div class="platform-row"><span class="platform-icon">⊞</span><span><b>Windows</b><small>Installer not published</small></span><span class="platform-state">Not available</span></div><div class="platform-row"><span class="platform-icon">⌘</span><span><b>macOS</b><small>Build not published</small></span><span class="platform-state">Not available</span></div><div class="platform-row"><span class="platform-icon">◈</span><span><b>Linux</b><small>Build not published</small></span><span class="platform-state">Not available</span></div><div class="release-footnote">Download counts will be added when release packages are available.</div></div></div>
+      </section>
+      <section class="contact-section section-shell reveal">
+        <div class="section-label"><span>04 / SAY HELLO</span><span class="label-rule"></span><span>MADE BY MOHAMED AMDOUNI</span></div>
+        <div class="contact-heading"><h2>Questions, ideas,<br /><em>or a good conversation?</em></h2><a class="button button-quiet contact-email" href="mailto:midouamdouni4@gmail.com">Write me an email <span aria-hidden="true">↗</span></a></div>
+        <div class="social-links" aria-label="Social profiles">
+          <a href="https://www.linkedin.com/in/mohamed--amdouni/" target="_blank" rel="noreferrer" aria-label="LinkedIn profile: Mohamed Amdouni"><span class="social-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 8.7H2.1V22h3.1V8.7ZM3.7 2a1.8 1.8 0 1 0 0 3.7 1.8 1.8 0 0 0 0-3.7ZM22 14.4c0-4-2.1-5.9-4.9-5.9a4.2 4.2 0 0 0-3.8 2v-1.8h-3V22h3.1v-6.6c0-1.7.3-3.4 2.5-3.4s2.2 2 2.2 3.5V22H22v-7.6Z"/></svg></span><span><b>LinkedIn</b><small>Professional profile</small></span><span class="social-arrow">↗</span></a>
+          <button class="social-copy" type="button" data-copy="mohamed-adhd" aria-label="Copy Discord username mohamed-adhd"><span class="social-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.7 5.1A18.5 18.5 0 0 0 15.1 3.7l-.6 1.2a17 17 0 0 0-5 0l-.6-1.2a18.4 18.4 0 0 0-4.6 1.4C1.4 9.5.6 13.8 1 18a18.6 18.6 0 0 0 5.7 2.9l1.2-1.9-1.9-.9.5-.4a13.2 13.2 0 0 0 11 0l.5.4-1.9.9 1.2 1.9A18.6 18.6 0 0 0 23 18c.5-4.9-.8-9.1-3.3-12.9ZM8.8 15.1c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.4 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z"/></svg></span><span><b>Discord</b><small class="discord-handle">mohamed-adhd</small></span><span class="social-arrow">⧉</span></button>
+          <a href="https://www.instagram.com/mohamed.dlc/" target="_blank" rel="noreferrer" aria-label="Instagram profile: mohamed.dlc"><span class="social-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.2 2h9.6A5.2 5.2 0 0 1 22 7.2v9.6a5.2 5.2 0 0 1-5.2 5.2H7.2A5.2 5.2 0 0 1 2 16.8V7.2A5.2 5.2 0 0 1 7.2 2Zm0 2A3.2 3.2 0 0 0 4 7.2v9.6A3.2 3.2 0 0 0 7.2 20h9.6a3.2 3.2 0 0 0 3.2-3.2V7.2A3.2 3.2 0 0 0 16.8 4H7.2Zm4.8 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.2-3a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Z"/></svg></span><span><b>Instagram</b><small>@mohamed.dlc</small></span><span class="social-arrow">↗</span></a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer section-shell"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">p</span><span>pika<span class="brand-period">.</span></span></a><p>Made with care by <a href="https://www.linkedin.com/in/mohamed--amdouni/" target="_blank" rel="noreferrer">Mohamed Amdouni</a>.</p><p class="copyright">© <span id="year">2026</span> Mohamed Amdouni. All rights reserved.</p></footer>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

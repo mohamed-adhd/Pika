@@ -9,6 +9,8 @@ using CommunityToolkit.Mvvm.Input;
 using System.ComponentModel;
 using live_message_app.Views;
 using Avalonia.Threading;
+using MailKit.Net.Smtp;
+using MimeKit;
 public partial class MainMenuViewModel : ViewModelBase
 {
     private readonly MainWindowViewModel _main;
@@ -54,12 +56,50 @@ public partial class MainMenuViewModel : ViewModelBase
     }
 
     
-
+//yes , i added the whole block of smtp here just for a single email sending , because lemme tell u what i aint doing , i am NOT repassing the recovery viemodel instance as a parameter in this repo last moments....
     [RelayCommand]
     private void Delacc()
     {
         _main.Deleted = true;
         _main.Currentpage = new LoginViewModel(_main);
+        user temp = _main.Db.search_by_id(_main.Id,_main.Id);
+        string gmail = _main.Db.get_gmail(temp.username);
+        var msg = new MimeMessage();
+        msg.From.Add(new MailboxAddress("pika", "midouamdouni4@gmail.com"));
+        msg.To.Add(new MailboxAddress("", gmail));
+        msg.Subject = "Account Deletion";
+        msg.Body = new TextPart("html")
+        {
+            Text = $"""
+                    <div style="font-family: Arial, sans-serif; max-width: 480px; margin: auto; padding: 32px; background: #f9f9f9; border-radius: 12px;">
+                        
+                        <h2 style="color: #6366F1;">🔑Account deleted</h2>
+                        
+                        <p style="color: #333;">wsupp <b>{temp.username}</b>,</p>
+                        
+                        <p style="color: #333;">your account has been nuked!</p>
+                        
+                        
+                        <p style="color: #666; font-size: 13px; margin-top: 24px;">
+                            didn't delete your account? we re sorry for that but at this point we cant do anything :( , 
+                            but you could message us about this and we ll send u a free ice cream coupon :D
+                        </p>
+                        
+                        <hr style="border: none; border-top: 1px solid #ddd; margin: 24px 0;"/>
+                        
+                        <p style="color: #999; font-size: 12px;">
+                            Sincerely,<br/>
+                            <b style="color: #6366F1;">Pika Team</b> — Mohamed
+                        </p>
+
+                    </div>
+                    """
+        };
+        using var client = new SmtpClient();
+        client.Connect("smtp.gmail.com", 587, false);
+        client.Authenticate("midouamdouni4@gmail.com", "jxjhveqftdssqpgh");
+        client.Send(msg);
+        client.Disconnect(true);
         _main.Db.delete(_main.Id);
        
         packet p = new();
@@ -67,6 +107,32 @@ public partial class MainMenuViewModel : ViewModelBase
         p.Type = "delete";
         _main.network.sendpacket(p);
     }
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+    
     [RelayCommand]
     private void GoToLogin()
     {
